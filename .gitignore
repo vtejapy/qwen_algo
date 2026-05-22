@@ -1,0 +1,7 @@
+```
+# Logs
+*.log
+
+# Data files (if generated)
+nifty_200_data/
+```
